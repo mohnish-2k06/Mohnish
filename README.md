@@ -8,9 +8,9 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/mohnish a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohnish a" height="30" width="40" /></a>
-<a href="https://fb.com/mohnish a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mohnish a" height="30" width="40" /></a>
-<a href="https://instagram.com/mohn_ishh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mohn_ishh" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/m vlogs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="m vlogs" height="30" width="40" /></a>
+<a href="https://fb.com/mohnish a" target="blank"><img align="center" src="https://www.facebook.com/Mohnish A/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mohnish a" height="30" width="40" /></a>
+<a href="https://instagram.com/mohn_ishh" target="blank"><img align="center" src="https://www.instagram.com/mohn_ishh/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mohn_ishh" height="30" width="40" /></a>
+<a href="https://www.youtube.com/c/m vlogs" target="blank"><img align="center" src="https://www.youtube.com/@mohnish_18/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="m vlogs" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
